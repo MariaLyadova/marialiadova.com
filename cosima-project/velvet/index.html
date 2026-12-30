@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<title>Private preview</title>
+<style>
+  body { margin:0; display:grid; place-items:center; min-height:100svh; background:#faf6f0; color:#512732; font:1rem system-ui }
+  form { width:min(20rem,85vw); display:grid; gap:.8rem }
+  h1 { font:normal 2.6rem Georgia,serif; text-align:center }
+  input,button { padding:.9rem; font:inherit; border:1px solid #512732; border-radius:.3rem }
+  button { background:#512732; color:white; cursor:pointer }
+  button:disabled { opacity:.6 }
+  [role=status] { min-height:3rem; margin:0; text-align:center }
+</style>
+<form method="post" autocomplete="off">
+  <h1>Private preview</h1>
+  <label for="password">Password</label>
+  <input id="password" type="password" required>
+  <button>Open preview</button>
+  <p role="status"></p>
+  <noscript>Please enable JavaScript to open this preview.</noscript>
+</form>
+<script type="module" src="../unlock.js"></script>
+</html>
